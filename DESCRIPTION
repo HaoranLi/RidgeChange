@@ -1,0 +1,14 @@
+Package: RidgeChange
+Type: Package
+Title: Ridge-Regularized Tests for High-Dimensional Mean Changes
+Version: 0.1.0
+Authors@R: person("Haoran", "Li", email = "hzl0152@auburn.edu",
+    role = c("aut", "cre"))
+Description: Test for changes in the mean of independent multivariate
+    observations using ridge-regularized cumulative sums. Provides a
+    single-change scan, a full multiple-change scan, and a discretized
+    multiple-change scan. Critical values and p-values are approximated
+    by simulation from the limiting Gaussian process.
+License: file LICENSE
+Encoding: UTF-8
+Imports: stats
